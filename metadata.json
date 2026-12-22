@@ -1,0 +1,6 @@
+{
+  "name": "Mbarete AI — Tu asistente de voz inteligente",
+  "description": "Agentes de voz con IA, 24/7. Mbarete contesta las llamadas de tu restaurante y opera campañas de call center de alto volumen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
